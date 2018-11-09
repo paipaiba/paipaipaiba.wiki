@@ -3,7 +3,7 @@
 
 海外用户请使用我们永久地址：https://www.paipaipaiba.com
 
-请选择访问速度最快的地址
+请选择访问速度最快的地址，请用**Firefox和Chrome浏览器**打开
 
 最新地址一：https://www.paipaipaiba.com
 
