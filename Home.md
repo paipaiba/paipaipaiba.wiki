@@ -3,7 +3,7 @@
 
 海外用户请使用我们永久地址：https://www.paipaipaiba.com
 
-请选择访问速度最快的地址，不管移动还是PC端建议使用**Firefox和Chrome浏览器**打开
+请选择访问速度最快的地址，不管手机、电脑、平板等建议使用**Firefox和Chrome浏览器**打开
 
 最新地址一：https://www.paipaipaiba.com
 
