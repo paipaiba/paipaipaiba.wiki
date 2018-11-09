@@ -1,9 +1,9 @@
 # 免费分享在线成人电影,情色图片,小说等免费资源
-啪啪啪吧在线视频发布新最地址-**请收藏**，观看视频请用**Firefox和Chrome浏览器**打开以下链接
+啪啪啪吧在线视频发布新最地址-**请收藏**，观看视频建议使用**Firefox和Chrome浏览器**打开以下链接
 
 海外用户请使用我们永久地址：https://www.paipaipaiba.com
 
-请选择访问速度最快的地址，请用**Firefox和Chrome浏览器**打开
+请选择访问速度最快的地址，不管移动还是PC端建议使用**Firefox和Chrome浏览器**打开
 
 最新地址一：https://www.paipaipaiba.com
 
